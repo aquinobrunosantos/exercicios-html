@@ -1,0 +1,73 @@
+/*Todas as midias*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body, html{
+    background-color: lightgray;
+
+}
+
+header{
+    background-color: gray;
+}
+
+header > h1{
+    padding: 10px;
+    text-align: center;
+}
+
+menu > ul{
+    list-style-type:none;
+    
+}
+
+menu > ul > li > a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    background-color: darkslategrey;
+    color: aliceblue;
+    text-align:center;
+    border-top: 2px solid gray;
+}
+
+menu > ul > li > a:hover{
+    background-color: grey;
+}
+
+main{
+    background-color: beige;
+    margin: auto;
+    width: 90vw;
+    padding: 10px;
+    border-radius:10px;
+}
+main >p{
+    text-align: justify;
+}
+
+#burger{
+    background-color: rgb(38, 33, 33);
+    color: white;
+    text-align: center;
+    display: block;
+    cursor: pointer;
+}
+
+#burger{
+    display: none;
+}
+
+
+@media screen and (max-width:767px){
+    #burger{
+        display: block;
+    }
+
+    #items{
+        display: none;
+    }
+}
